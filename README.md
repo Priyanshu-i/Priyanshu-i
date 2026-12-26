@@ -1,10 +1,8 @@
 <h1 align="center"> 👋 Hi, I’m Priyanshu Singh</h1>
 <h3>A passionate Coder</h3>
 
-- 👀 I’m interested in Artificial Intelligence & Machine Learning.
-- 🌱 I’m currently learning Web development.
+- 👀 I’m interested in AI, Mathematics and Psychology
 - 💞️ I’m looking to collaborate on Open Source.
-- 📫 How to reach me ...not now!
 - 😄 Pronouns: he/him
 - ⚡ Fun fact: "The term 'artificial intelligence' was coined by John McCarthy in 1956."
 
